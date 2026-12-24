@@ -1,6 +1,6 @@
 # Stock lots and three ledgers
 
-This is the part of Hesab-Kitab that posts a sale. Hesab-Kitab is a stock and sales program for wholesale traders
+This is the part of Tam Hesab that posts a sale. Tam Hesab is a stock and sales program for wholesale traders
 that I built. The system is private, so this part is cut out to be read on its own. It has the domain classes, the
 posting code, the PostgreSQL schema, the tests and a small HTTP host to try it with.
 
